@@ -88,7 +88,7 @@ class BookRepositoryTest {
     @Order(3)
     @DisplayName("저자명으로 도서 목록 조회 테스트")
     void testFindByAuthor() {
-        List<Book> result = bookRepository.findByAuthor("박둘리");
+        List<Book> result = bookRepository.findByAuthorContaining("박둘리");
 
         System.out.println("저자 조회 결과: " + result);
 
